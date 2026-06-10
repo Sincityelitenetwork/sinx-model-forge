@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+venv/
+runs/
+trained_models_gui/
+exported_models_gui/
+yolo_gui_workspace/
+*.pt
+*.onnx
+*.engine
+.github/workflows/
+dir_strcuture.txt*.log
